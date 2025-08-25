@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Joke Jenerater",
+  "version": "1.0",
+  "description": "Shows a random joke every time you click the extension icon.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "joke.png",
+      "48": "joke.png",
+      "32": "joke.png",
+      "128": "joke.png"
+    },
+        "icons": {
+          "16": "joke.png",
+          "32": "joke.png",
+          "48": "joke.png",
+          "128": "joke.png"
+        }
+  },
+  "permissions": []
+}
